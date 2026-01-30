@@ -1,0 +1,8 @@
+Response time bucket,Leads,Quality
+< 2 minutes,9,AI target zone
+2–15 minutes,14,Strong
+15–60 minutes,18,Okay
+1–6 hours,30,Weak
+6–24 hours,35,Poor
+24–48 hours,62,Very poor
+> 48 hours,46,Lost opportunity

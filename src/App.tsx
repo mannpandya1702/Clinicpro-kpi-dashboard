@@ -15,7 +15,6 @@ import {
   Target,
   CalendarCheck,
   TrendingUp,
-  PhoneMissed,
   Sparkles,
   Timer,
 } from "lucide-react";

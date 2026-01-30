@@ -100,7 +100,7 @@ export function buildDashboardData(clientId: string, range: DateRange, today: Da
   // Distribute leads among <=5 minutes buckets
   const pUnder1 = 0.55 + rand01(seed, 10) * 0.15; // 55–70%
   const p1to2 = 0.18 + rand01(seed, 11) * 0.10;   // 18–28%
-  //const p2to5 = 1 - pUnder1 - p1to2;
+
   const under1 = Math.round(leads * clamp(pUnder1, 0.5, 0.75));
   const oneToTwo = Math.round(leads * clamp(p1to2, 0.12, 0.3));
   const twoToFive = Math.max(0, leads - under1 - oneToTwo);
